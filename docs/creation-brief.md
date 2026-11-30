@@ -5,7 +5,8 @@
 Create an English, vendor-neutral engineering playbook for trustworthy delegation,
 human understanding, and evidence-based delivery. Discovery found an empty local
 directory and an empty GitHub repository owned by the authenticated account.
-The supplied repository is public; the requested publication default is private.
+The supplied repository is public. The user explicitly approved public publication
+on 2026-11-30, replacing the original private-publication requirement.
 
 ## Decisions
 
@@ -22,6 +23,8 @@ The supplied repository is public; the requested publication default is private.
 - **D-005 — Validation:** check local references and document structure, inspect
   all documents for consistency, and provide manual behavioral scenarios.
   Static checks and editorial review do not establish model adherence.
+- **D-006 — Visibility:** retain public visibility and publish to the supplied
+  repository, explicitly authorized by the user on 2026-11-30.
 
 ## Alternatives and consequences
 
@@ -32,8 +35,8 @@ No framework, model, installation mechanism, or agent orchestration is required.
 
 ## Boundaries and risks
 
-- **R-001:** public publication conflicts with the requested private destination.
-  Hold publication until the user resolves **Q-001**; local authoring can proceed.
+- **R-001:** public publication exposes all committed content. Include only the
+  reviewed generic guidance and synthetic examples; privacy boundaries still apply.
 - **R-002:** Markdown cannot enforce permissions or guarantee agent behavior.
   Document host enforcement and label behavioral evaluation limits explicitly.
 - Include only generic guidance and synthetic examples. Exclude project records,
@@ -49,7 +52,7 @@ No framework, model, installation mechanism, or agent orchestration is required.
 - **AC-006:** meaningful Git commit and publication at the authorized visibility,
   or exact remaining commands if publication is unavailable.
 
-## Unresolved decision
+## Resolved decision
 
-**Q-001:** make the supplied repository private, publish publicly by explicit
-exception, or keep the completed repository local. No answer is inferred.
+**Q-001 — Resolved:** the user explicitly selected public publication on 2026-11-30.
+No material decisions remain unresolved for publication.
