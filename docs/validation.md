@@ -1,6 +1,6 @@
 # Initial delivery validation — 2026-11-30
 
-Scope: the initial Markdown working tree, before publication. This record separates
+Scope: the initial Markdown collection and its public publication. This record separates
 structural checks, editorial inspection, and behavioral claims.
 
 | Criterion | Evidence and limit | Status |
@@ -10,7 +10,7 @@ structural checks, editorial inspection, and behavioral claims.
 | AC-003 Six skills | All six files contain metadata, purpose, context, procedure, output, boundaries, and completion criteria; retrospective is manually invoked and read-only by default | PASS |
 | AC-004 Practical support | Five profiles, nine templates, six examples, five workflow variants plus standard workflow, and 20 synthetic manual scenarios inspected | PASS |
 | AC-005 Document consistency | One-off Python checks of Markdown-only content, internal links/routed paths, titles, skill sections, root length, and duplicate long paragraphs; complete editorial review | PASS |
-| AC-006 Commit/publication | Publication is held pending the explicit visibility choice; supplied remote was confirmed public and empty | BLOCKED |
+| AC-006 Commit/publication | User approved public publication; push succeeded; GitHub reported PUBLIC and remote main matched local content revision `67bb323c5897b521ec0b0a3f2ca1f5346b770f30` | PASS |
 
 ## Review and corrections
 
@@ -36,5 +36,6 @@ changes are included. These are inspection conclusions, not security guarantees.
   revisions were **NOT RUN**. No improvement or productivity measurement is claimed.
 - No build or application tests apply to this Markdown-only repository. Structural
   checks, editorial inspection, and model behavioral evaluation remain distinct.
-- Publication visibility and the remote commit must be verified after the user's
-  choice; a local commit alone does not establish private GitHub publication.
+- Publication was checked with `gh repo view` and `git ls-remote` against the
+  local revision. The publication record is a subsequent documentation update;
+  public visibility is the user's explicit exception to the original private requirement.
